@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>PetPost - Available Pets</title>
+</head>
+<body>
+  <h1>Adoptable Pets</h1>
+  {% for pet in pets %}
+    <div>
+      <img src="{{ pet.image_url }}" alt="{{ pet.name }}" width="200"><br>
+      <strong>{{ pet.name }}</strong><br>
+      Age: {{ pet.age }}<br>
+      Breed: {{ pet.breed }}<br><br>
+    </div>
+  {% endfor %}
+  <a href="/upload">Add a Pet</a>
+</body>
+</html>
